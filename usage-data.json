@@ -118,6 +118,15 @@
    "used_percent": 21
   },
   {
+   "id": "premium-traffic",
+   "name": "六六云精品中转（9929）· 流量",
+   "remaining_text": "剩余约 982 GB",
+   "reset_at": null,
+   "reset_text": "月流量 1TB · 2026-12-30 左右重置 · 服务器计数器口径",
+   "status": "active",
+   "used_percent": 2
+  },
+  {
    "id": "panda-vpn",
    "name": "Panda VPN 订阅",
    "remaining_text": "待接入",
@@ -136,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-11-30T11:43:56+08:00",
- "updated_at_text": "2026-11-30 11:43 CST"
+ "updated_at": "2026-11-30T12:53:01+08:00",
+ "updated_at_text": "2026-11-30 12:53 CST"
 }
