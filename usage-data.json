@@ -3,11 +3,11 @@
   {
    "id": "muse-weekly",
    "name": "Muse 订阅周用量（Power 档）",
-   "remaining_text": "剩余 75%",
+   "remaining_text": "剩余 72%",
    "reset_at": "2026-12-04T20:37:00+08:00",
    "reset_text": "2026-12-04 20:37 CST 重置",
    "status": "active",
-   "used_percent": 25
+   "used_percent": 28
   },
   {
    "id": "muse-referral-pool",
@@ -48,11 +48,11 @@
   {
    "id": "agy-ruixuan",
    "name": "瑞璇",
-   "remaining_text": "剩余 0%",
-   "reset_at": "2026-12-03T11:42:39+08:00",
-   "reset_text": "2026-12-03 11:42 CST 重置（周池）",
+   "remaining_text": "剩余 50%",
+   "reset_at": "2026-12-02T20:44:45+08:00",
+   "reset_text": "2026-12-02 20:44 CST 重置（周池）",
    "status": "active",
-   "used_percent": 100
+   "used_percent": 50
   },
   {
    "id": "session-context",
@@ -111,11 +111,11 @@
   {
    "id": "landing-traffic",
    "name": "六六云落地 · 流量",
-   "remaining_text": "剩余约 811 GB",
+   "remaining_text": "剩余约 788 GB",
    "reset_at": null,
    "reset_text": "月流量 1TB · 2026-12-21 左右重置 · 服务器计数器口径",
    "status": "active",
-   "used_percent": 19
+   "used_percent": 21
   },
   {
    "id": "panda-vpn",
@@ -136,6 +136,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-11-29T23:43:21+08:00",
- "updated_at_text": "2026-11-29 23:43 CST"
+ "updated_at": "2026-11-30T11:43:56+08:00",
+ "updated_at_text": "2026-11-30 11:43 CST"
 }
