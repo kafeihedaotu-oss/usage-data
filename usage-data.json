@@ -28,13 +28,13 @@
    "used_percent": 15
   },
   {
-   "id": "agy-ruilan",
-   "name": "瑞岚",
-   "remaining_text": "剩余 0%",
-   "reset_at": "2026-12-03T11:56:59+08:00",
-   "reset_text": "2026-12-03 11:56 CST 重置（周池）",
+   "id": "agy-ruiwen-weekly",
+   "name": "瑞雯 · 周",
+   "remaining_text": "剩余 96%",
+   "reset_at": "2026-12-08T15:14:49+08:00",
+   "reset_text": "2026-12-08 15:14 CST 重置（周池）",
    "status": "active",
-   "used_percent": 100
+   "used_percent": 4
   },
   {
    "id": "agy-ruixi",
@@ -46,13 +46,13 @@
    "used_percent": 24
   },
   {
-   "id": "agy-ruixuan",
-   "name": "瑞璇",
-   "remaining_text": "剩余 0%",
-   "reset_at": "2026-12-03T11:42:40+08:00",
-   "reset_text": "2026-12-03 11:42 CST 重置（周池）",
+   "id": "agy-ruixi-weekly",
+   "name": "瑞汐 · 周",
+   "remaining_text": "剩余 91%",
+   "reset_at": "2026-12-08T15:15:01+08:00",
+   "reset_text": "2026-12-08 15:15 CST 重置（周池）",
    "status": "active",
-   "used_percent": 100
+   "used_percent": 9
   },
   {
    "id": "session-context",
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-01T23:41:49+08:00",
- "updated_at_text": "2026-12-01 23:41 CST"
+ "updated_at": "2026-12-02T00:04:56+08:00",
+ "updated_at_text": "2026-12-02 00:04 CST"
 }
