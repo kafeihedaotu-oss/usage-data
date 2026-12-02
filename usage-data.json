@@ -3,11 +3,11 @@
   {
    "id": "muse-weekly",
    "name": "Muse 订阅周用量（Power 档）",
-   "remaining_text": "剩余 41%",
-   "reset_at": "2026-12-04T20:37:00+08:00",
-   "reset_text": "2026-12-04 20:37 CST 重置",
+   "remaining_text": "剩余 40%",
+   "reset_at": "2026-12-04T12:37:00+08:00",
+   "reset_text": "2026-12-04 12:37 CST 重置",
    "status": "active",
-   "used_percent": 59
+   "used_percent": 60
   },
   {
    "id": "muse-referral-pool",
@@ -111,7 +111,7 @@
   {
    "id": "landing-traffic",
    "name": "六六云落地 · 流量",
-   "remaining_text": "剩余约 625 GB",
+   "remaining_text": "剩余约 624 GB",
    "reset_at": null,
    "reset_text": "月流量 1TB · 2026-12-21 左右重置 · 服务器计数器口径",
    "status": "active",
@@ -120,7 +120,7 @@
   {
    "id": "premium-traffic",
    "name": "六六云精品中转（9929）· 流量",
-   "remaining_text": "剩余约 883 GB",
+   "remaining_text": "剩余约 882 GB",
    "reset_at": null,
    "reset_text": "月流量 1TB · 2026-12-30 左右重置 · 服务器计数器口径",
    "status": "active",
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-02T17:43:07+08:00",
- "updated_at_text": "2026-12-02 17:43 CST"
+ "updated_at": "2026-12-02T17:53:16.918086+08:00",
+ "updated_at_text": "2026-12-02 17:53 CST"
 }
