@@ -86,7 +86,7 @@
    "name": "Modal GPU 月额度",
    "remaining_text": "剩余 $30",
    "reset_at": null,
-   "reset_text": "每月刷新 $30 · 12 月赠金已刷新，本月我方无 Modal 任务、用量约 $0；11 月超额 $1.13 开票状态待核实（账单接口暂连不上）",
+   "reset_text": "每月刷新 $30 · 12 月赠金 $30.00 实测在账（12-06 14:08 Modal 页面）、本月用量 $0；11 月超额 $1.13 开票状态待核实",
    "status": "active",
    "used_percent": 0
   },
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-06T14:07:27.292561+08:00",
- "updated_at_text": "2026-12-06 14:07 CST"
+ "updated_at": "2026-12-06T14:09:15.777896+08:00",
+ "updated_at_text": "2026-12-06 14:09 CST"
 }
