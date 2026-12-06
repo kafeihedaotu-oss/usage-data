@@ -3,11 +3,11 @@
   {
    "id": "muse-weekly",
    "name": "Muse 订阅周用量（Power 档）",
-   "remaining_text": "剩余 80%",
+   "remaining_text": "剩余 77%",
    "reset_at": "2026-12-11T20:37:00+08:00",
    "reset_text": "2026-12-11 20:37 CST 重置",
    "status": "active",
-   "used_percent": 20
+   "used_percent": 23
   },
   {
    "id": "muse-referral-pool",
@@ -21,38 +21,38 @@
   {
    "id": "agy-ruiwen",
    "name": "瑞雯",
-   "remaining_text": "剩余 93%",
-   "reset_at": "2026-12-06T21:31:48+08:00",
-   "reset_text": "2026-12-06 21:31 CST 重置（5 小时池）",
+   "remaining_text": "剩余 86%",
+   "reset_at": "2026-12-07T02:31:48+08:00",
+   "reset_text": "2026-12-07 02:31 CST 重置（5 小时池）",
    "status": "active",
-   "used_percent": 7
+   "used_percent": 14
   },
   {
    "id": "agy-ruiwen-weekly",
    "name": "瑞雯 · 周",
-   "remaining_text": "剩余 96%",
+   "remaining_text": "剩余 89%",
    "reset_at": "2026-12-13T11:31:48+08:00",
    "reset_text": "2026-12-13 11:31 CST 重置（周池）",
    "status": "active",
-   "used_percent": 4
+   "used_percent": 11
   },
   {
    "id": "agy-ruixi",
    "name": "瑞汐",
-   "remaining_text": "剩余 100%",
-   "reset_at": "2026-12-06T22:05:44+08:00",
-   "reset_text": "2026-12-06 22:05 CST 重置（5 小时池）",
+   "remaining_text": "剩余 94%",
+   "reset_at": "2026-12-07T03:48:37+08:00",
+   "reset_text": "2026-12-07 03:48 CST 重置（5 小时池）",
    "status": "active",
-   "used_percent": 0
+   "used_percent": 6
   },
   {
    "id": "agy-ruixi-weekly",
    "name": "瑞汐 · 周",
-   "remaining_text": "剩余 98%",
+   "remaining_text": "剩余 93%",
    "reset_at": "2026-12-13T12:05:44+08:00",
    "reset_text": "2026-12-13 12:05 CST 重置（周池）",
    "status": "active",
-   "used_percent": 2
+   "used_percent": 7
   },
   {
    "id": "session-context",
@@ -111,20 +111,20 @@
   {
    "id": "landing-traffic",
    "name": "六六云落地 · 流量",
-   "remaining_text": "剩余约 351 GB",
+   "remaining_text": "剩余约 324 GB",
    "reset_at": null,
    "reset_text": "月流量 1TB · 2026-12-21 左右重置 · 服务器计数器口径",
    "status": "active",
-   "used_percent": 65
+   "used_percent": 68
   },
   {
    "id": "premium-traffic",
    "name": "六六云精品中转（9929）· 流量",
-   "remaining_text": "剩余约 600 GB",
+   "remaining_text": "剩余约 570 GB",
    "reset_at": null,
    "reset_text": "月流量 1TB · 2026-12-30 左右重置 · 服务器计数器口径",
    "status": "active",
-   "used_percent": 40
+   "used_percent": 43
   },
   {
    "id": "panda-vpn",
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-06T17:42:41.721497+08:00",
- "updated_at_text": "2026-12-06 17:42 CST"
+ "updated_at": "2026-12-06T23:43:24.395668+08:00",
+ "updated_at_text": "2026-12-06 23:43 CST"
 }
