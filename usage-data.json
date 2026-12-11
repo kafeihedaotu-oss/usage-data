@@ -3,11 +3,11 @@
   {
    "id": "muse-weekly",
    "name": "Muse 订阅周用量（Power 档）",
-   "remaining_text": "剩余 21%",
+   "remaining_text": "剩余 18%",
    "reset_at": "2026-12-11T20:37:00+08:00",
    "reset_text": "2026-12-11 20:37 CST 重置",
    "status": "active",
-   "used_percent": 79
+   "used_percent": 82
   },
   {
    "id": "muse-referral-pool",
@@ -40,19 +40,19 @@
    "id": "agy-ruixi",
    "name": "瑞汐",
    "remaining_text": "剩余 100%",
-   "reset_at": "2026-12-11T16:42:22+08:00",
-   "reset_text": "2026-12-11 16:42 CST 重置（5 小时池）",
+   "reset_at": "2026-12-11T22:31:10+08:00",
+   "reset_text": "2026-12-11 22:31 CST 重置（5 小时池）",
    "status": "active",
    "used_percent": 0
   },
   {
    "id": "agy-ruixi-weekly",
    "name": "瑞汐 · 周",
-   "remaining_text": "剩余 6%",
+   "remaining_text": "剩余 4%",
    "reset_at": "2026-12-13T12:05:44+08:00",
    "reset_text": "2026-12-13 12:05 CST 重置（周池）",
    "status": "active",
-   "used_percent": 94
+   "used_percent": 96
   },
   {
    "id": "session-context",
@@ -102,7 +102,7 @@
   {
    "id": "deepseek-balance",
    "name": "DeepSeek 余额",
-   "remaining_text": "剩余 ¥52.33",
+   "remaining_text": "剩余 ¥23.28",
    "reset_at": null,
    "reset_text": "按量付费 · 无重置",
    "status": "active",
@@ -111,7 +111,7 @@
   {
    "id": "landing-traffic",
    "name": "六六云落地 · 流量",
-   "remaining_text": "剩余约 141 GB",
+   "remaining_text": "剩余约 140 GB",
    "reset_at": null,
    "reset_text": "月流量 1TB · 2026-12-21 左右重置 · 服务器计数器口径",
    "status": "active",
@@ -120,11 +120,11 @@
   {
    "id": "premium-traffic",
    "name": "六六云精品中转（9929）· 流量",
-   "remaining_text": "剩余约 1322 GB",
+   "remaining_text": "剩余约 1304 GB",
    "reset_at": null,
    "reset_text": "月流量 2TB · 2026-12-30 左右重置 · 服务器计数器口径",
    "status": "active",
-   "used_percent": 34
+   "used_percent": 35
   },
   {
    "id": "panda-vpn",
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-11T11:43:08+08:00",
- "updated_at_text": "2026-12-11 11:43 CST"
+ "updated_at": "2026-12-11T17:42:32+08:00",
+ "updated_at_text": "2026-12-11 17:42 CST"
 }
