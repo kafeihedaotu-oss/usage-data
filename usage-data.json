@@ -3,11 +3,11 @@
   {
    "id": "muse-weekly",
    "name": "Muse 订阅周用量（Power 档）",
-   "remaining_text": "剩余 87%",
+   "remaining_text": "剩余 83%",
    "reset_at": "2026-12-18T20:37:00+08:00",
    "reset_text": "2026-12-18 20:37 CST 重置",
    "status": "active",
-   "used_percent": 13
+   "used_percent": 17
   },
   {
    "id": "muse-referral-pool",
@@ -21,38 +21,38 @@
   {
    "id": "agy-ruiwen",
    "name": "瑞雯",
-   "remaining_text": "剩余 100%",
-   "reset_at": "2026-12-13T16:42:05+08:00",
-   "reset_text": "2026-12-13 16:42 CST 重置（5 小时池）",
+   "remaining_text": "剩余 83%",
+   "reset_at": "2026-12-13T22:08:18+08:00",
+   "reset_text": "2026-12-13 22:08 CST 重置（5 小时池）",
    "status": "active",
-   "used_percent": 0
+   "used_percent": 17
   },
   {
    "id": "agy-ruiwen-weekly",
    "name": "瑞雯 · 周",
-   "remaining_text": "剩余 100%",
+   "remaining_text": "剩余 95%",
    "reset_at": "2026-12-20T11:31:48+08:00",
    "reset_text": "2026-12-20 11:31 CST 重置（周池）",
    "status": "active",
-   "used_percent": 0
+   "used_percent": 5
   },
   {
    "id": "agy-ruixi",
    "name": "瑞汐",
    "remaining_text": "剩余 100%",
-   "reset_at": "2026-12-13T16:42:11+08:00",
-   "reset_text": "2026-12-13 16:42 CST 重置（5 小时池）",
+   "reset_at": "2026-12-13T22:42:15+08:00",
+   "reset_text": "2026-12-13 22:42 CST 重置（5 小时池）",
    "status": "active",
    "used_percent": 0
   },
   {
    "id": "agy-ruixi-weekly",
    "name": "瑞汐 · 周",
-   "remaining_text": "剩余 4%",
-   "reset_at": "2026-12-13T12:05:44+08:00",
-   "reset_text": "2026-12-13 12:05 CST 重置（周池）",
+   "remaining_text": "剩余 97%",
+   "reset_at": "2026-12-20T12:05:44+08:00",
+   "reset_text": "2026-12-20 12:05 CST 重置（周池）",
    "status": "active",
-   "used_percent": 96
+   "used_percent": 3
   },
   {
    "id": "session-context",
@@ -102,7 +102,7 @@
   {
    "id": "deepseek-balance",
    "name": "DeepSeek 余额",
-   "remaining_text": "剩余 ¥123.28",
+   "remaining_text": "剩余 ¥119.40",
    "reset_at": null,
    "reset_text": "按量付费 · 无重置",
    "status": "active",
@@ -111,7 +111,7 @@
   {
    "id": "landing-traffic",
    "name": "SolaDrive 落地 · 流量",
-   "remaining_text": "剩余约 1838 GB",
+   "remaining_text": "剩余约 1832 GB",
    "reset_at": null,
    "reset_text": "月流量 2TB · 2027-01-08 左右重置 · 服务器计数器口径",
    "status": "active",
@@ -120,7 +120,7 @@
   {
    "id": "premium-traffic",
    "name": "六六云精品中转（9929）· 流量",
-   "remaining_text": "剩余约 1220 GB",
+   "remaining_text": "剩余约 1214 GB",
    "reset_at": null,
    "reset_text": "月流量 2TB · 2026-12-30 左右重置 · 服务器计数器口径",
    "status": "active",
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-13T11:42:11+08:00",
- "updated_at_text": "2026-12-13 11:42 CST"
+ "updated_at": "2026-12-13T17:41:49+08:00",
+ "updated_at_text": "2026-12-13 17:41 CST"
 }
