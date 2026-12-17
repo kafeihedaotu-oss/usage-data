@@ -1,150 +1,150 @@
 {
- "items": [
-  {
-   "id": "muse-weekly",
-   "name": "Muse 订阅周用量（Power 档）",
-   "remaining_text": "剩余 0%",
-   "reset_at": "2026-12-20T20:26:00+08:00",
-   "reset_text": "2026-12-20 20:26 CST 重置",
-   "status": "active",
-   "used_percent": 100
-  },
-  {
-   "id": "muse-referral-pool",
-   "name": "Muse 推荐额外 Token 池",
-   "remaining_text": "剩余 20.8B tokens",
-   "reset_at": null,
-   "reset_text": "暂无重置，用完为止",
-   "status": "active",
-   "used_percent": 0
-  },
-  {
-   "id": "agy-ruiwen",
-   "name": "瑞雯",
-   "remaining_text": "剩余 100%",
-   "reset_at": "2026-12-17T22:24:51+08:00",
-   "reset_text": "2026-12-17 22:24 CST 重置（5 小时池）",
-   "status": "active",
-   "used_percent": 0
-  },
-  {
-   "id": "agy-ruiwen-weekly",
-   "name": "瑞雯 · 周",
-   "remaining_text": "剩余 6%",
-   "reset_at": "2026-12-20T11:31:48+08:00",
-   "reset_text": "2026-12-20 11:31 CST 重置（周池）",
-   "status": "active",
-   "used_percent": 94
-  },
-  {
-   "id": "agy-ruixi",
-   "name": "瑞汐",
-   "remaining_text": "剩余 90%",
-   "reset_at": "2026-12-17T21:36:03+08:00",
-   "reset_text": "2026-12-17 21:36 CST 重置（5 小时池）",
-   "status": "active",
-   "used_percent": 10
-  },
-  {
-   "id": "agy-ruixi-weekly",
-   "name": "瑞汐 · 周",
-   "remaining_text": "剩余 25%",
-   "reset_at": "2026-12-20T12:05:44+08:00",
-   "reset_text": "2026-12-20 12:05 CST 重置（周池）",
-   "status": "active",
-   "used_percent": 75
-  },
-  {
-   "id": "dedione-traffic",
-   "name": "DediOne CMIN2 备份 · 流量",
-   "used_percent": 1,
-   "remaining_text": "剩余约 497 GB",
-   "reset_at": null,
-   "reset_text": "月流量 500GB · 每月 17 日左右重置 · 服务器计数器口径",
-   "status": "active"
-  },
-  {
-   "id": "kaggle-gpu",
-   "name": "Kaggle GPU 周额度",
-   "remaining_text": "剩余约 30 小时",
-   "reset_at": null,
-   "reset_text": "每周重置（页面未显示具体时刻）",
-   "status": "active",
-   "used_percent": 0
-  },
-  {
-   "id": "gcp-gpu",
-   "name": "GCP GPU 赠金（T4 / L4）",
-   "remaining_text": "剩余 $293.29",
-   "reset_at": null,
-   "reset_text": "赠金 2027-01-22 到期 · 配额 T4×1、L4×1",
-   "status": "active",
-   "used_percent": 2
-  },
-  {
-   "id": "modal-gpu",
-   "name": "Modal GPU 月额度",
-   "remaining_text": "剩余 $30",
-   "reset_at": null,
-   "reset_text": "每月刷新 $30 · 12 月赠金 $30.00 实测在账（12-06 14:08 Modal 页面）、本月用量 $0；11 月超额 $11 开票状态待核实",
-   "status": "active",
-   "used_percent": 0
-  },
-  {
-   "id": "colab-gpu",
-   "name": "Colab 免费 GPU",
-   "remaining_text": "会话制 · 单次 ≤12 小时",
-   "reset_at": null,
-   "reset_text": "免费层 T4 · 无固定周额度",
-   "status": "active",
-   "used_percent": null
-  },
-  {
-   "id": "deepseek-balance",
-   "name": "DeepSeek 余额",
-   "remaining_text": "剩余 ¥111.41",
-   "reset_at": null,
-   "reset_text": "按量付费 · 无重置",
-   "status": "active",
-   "used_percent": null
-  },
-  {
-   "id": "landing-traffic",
-   "name": "SolaDrive 落地 · 流量",
-   "remaining_text": "剩余约 1569 GB",
-   "reset_at": null,
-   "reset_text": "月流量 2TB · 2027-01-08 左右重置 · 服务器计数器口径",
-   "status": "active",
-   "used_percent": 22
-  },
-  {
-   "id": "premium-traffic",
-   "name": "六六云精品中转（9929）· 流量",
-   "remaining_text": "剩余约 370 GB",
-   "reset_at": null,
-   "reset_text": "月流量 1TB · 2026-12-30 左右重置 · 服务器计数器口径",
-   "status": "active",
-   "used_percent": 63
-  },
-  {
-   "id": "panda-vpn",
-   "name": "Panda VPN 订阅",
-   "remaining_text": "待接入",
-   "reset_at": null,
-   "reset_text": "到期 2027-03-07",
-   "status": "pending",
-   "used_percent": null
-  },
-  {
-   "id": "ms-rewards",
-   "name": "Microsoft Rewards 分数",
-   "remaining_text": "待接入",
-   "reset_at": null,
-   "reset_text": "待接入",
-   "status": "pending",
-   "used_percent": null
-  }
- ],
- "updated_at": "2026-12-17T17:56:12.445345+08:00",
- "updated_at_text": "2026-12-17 17:56 CST"
+  "items": [
+    {
+      "id": "muse-weekly",
+      "name": "Muse 订阅周用量（Power 档）",
+      "remaining_text": "剩余 0%",
+      "reset_at": "2026-12-20T20:26:00+08:00",
+      "reset_text": "2026-12-20 20:26 CST 重置",
+      "status": "active",
+      "used_percent": 100
+    },
+    {
+      "id": "muse-referral-pool",
+      "name": "Muse 推荐额外 Token 池",
+      "remaining_text": "剩余 20.8B tokens",
+      "reset_at": null,
+      "reset_text": "暂无重置，用完为止",
+      "status": "active",
+      "used_percent": 0
+    },
+    {
+      "id": "agy-ruiwen",
+      "name": "瑞雯",
+      "remaining_text": "剩余 100%",
+      "reset_at": "2026-12-17T22:24:51+08:00",
+      "reset_text": "2026-12-17 22:24 CST 重置（5 小时池）",
+      "status": "active",
+      "used_percent": 0
+    },
+    {
+      "id": "agy-ruiwen-weekly",
+      "name": "瑞雯 · 周",
+      "remaining_text": "剩余 6%",
+      "reset_at": "2026-12-20T11:31:48+08:00",
+      "reset_text": "2026-12-20 11:31 CST 重置（周池）",
+      "status": "active",
+      "used_percent": 94
+    },
+    {
+      "id": "agy-ruixi",
+      "name": "瑞汐",
+      "remaining_text": "剩余 90%",
+      "reset_at": "2026-12-17T21:36:03+08:00",
+      "reset_text": "2026-12-17 21:36 CST 重置（5 小时池）",
+      "status": "active",
+      "used_percent": 10
+    },
+    {
+      "id": "agy-ruixi-weekly",
+      "name": "瑞汐 · 周",
+      "remaining_text": "剩余 25%",
+      "reset_at": "2026-12-20T12:05:44+08:00",
+      "reset_text": "2026-12-20 12:05 CST 重置（周池）",
+      "status": "active",
+      "used_percent": 75
+    },
+    {
+      "id": "dedione-traffic",
+      "name": "DediOne CMIN2 备份 · 流量",
+      "used_percent": 1,
+      "remaining_text": "剩余约 497 GB",
+      "reset_at": null,
+      "reset_text": "月流量 500GB · 每月 17 日左右重置 · 服务器计数器口径",
+      "status": "active"
+    },
+    {
+      "id": "kaggle-gpu",
+      "name": "Kaggle GPU 周额度",
+      "remaining_text": "剩余约 30 小时",
+      "reset_at": null,
+      "reset_text": "每周重置（页面未显示具体时刻）",
+      "status": "active",
+      "used_percent": 0
+    },
+    {
+      "id": "gcp-gpu",
+      "name": "GCP GPU 赠金（T4 / L4）",
+      "remaining_text": "剩余 $293.29",
+      "reset_at": null,
+      "reset_text": "赠金 2027-01-22 到期 · 配额 T4×1、L4×1",
+      "status": "active",
+      "used_percent": 2
+    },
+    {
+      "id": "modal-gpu",
+      "name": "Modal GPU 月额度",
+      "remaining_text": "剩余 $30",
+      "reset_at": null,
+      "reset_text": "每月刷新 $30 · 12 月赠金 $30.00 实测在账（12-06 14:08 Modal 页面）、本月用量 $0；11 月超额 $11 开票状态待核实",
+      "status": "active",
+      "used_percent": 0
+    },
+    {
+      "id": "colab-gpu",
+      "name": "Colab 免费 GPU",
+      "remaining_text": "会话制 · 单次 ≤12 小时",
+      "reset_at": null,
+      "reset_text": "免费层 T4 · 无固定周额度",
+      "status": "active",
+      "used_percent": null
+    },
+    {
+      "id": "deepseek-balance",
+      "name": "DeepSeek 余额",
+      "remaining_text": "剩余 ¥111.41",
+      "reset_at": null,
+      "reset_text": "按量付费 · 无重置",
+      "status": "active",
+      "used_percent": null
+    },
+    {
+      "id": "landing-traffic",
+      "name": "SolaDrive 落地 · 流量",
+      "remaining_text": "剩余约 1569 GB",
+      "reset_at": null,
+      "reset_text": "月流量 2TB · 2027-01-08 左右重置 · 服务器计数器口径",
+      "status": "active",
+      "used_percent": 22
+    },
+    {
+      "id": "premium-traffic",
+      "name": "六六云精品中转（9929）· 流量",
+      "remaining_text": "剩余约 929 GB",
+      "reset_at": null,
+      "reset_text": "月流量 2TB · 2026-12-30 左右重置 · 服务器计数器口径",
+      "status": "active",
+      "used_percent": 54
+    },
+    {
+      "id": "panda-vpn",
+      "name": "Panda VPN 订阅",
+      "remaining_text": "待接入",
+      "reset_at": null,
+      "reset_text": "到期 2027-03-07",
+      "status": "pending",
+      "used_percent": null
+    },
+    {
+      "id": "ms-rewards",
+      "name": "Microsoft Rewards 分数",
+      "remaining_text": "待接入",
+      "reset_at": null,
+      "reset_text": "待接入",
+      "status": "pending",
+      "used_percent": null
+    }
+  ],
+  "updated_at": "2026-12-17T17:56:12.445345+08:00",
+  "updated_at_text": "2026-12-17 17:56 CST"
 }
