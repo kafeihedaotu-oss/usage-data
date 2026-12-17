@@ -12,7 +12,7 @@
   {
    "id": "muse-referral-pool",
    "name": "Muse 推荐额外 Token 池",
-   "remaining_text": "剩余 20B tokens",
+   "remaining_text": "剩余 20.8B tokens",
    "reset_at": null,
    "reset_text": "暂无重置，用完为止",
    "status": "active",
@@ -21,38 +21,38 @@
   {
    "id": "agy-ruiwen",
    "name": "瑞雯",
-   "remaining_text": "剩余 8%",
-   "reset_at": "2026-12-20T11:31:48+08:00",
-   "reset_text": "2026-12-20 11:31 CST 重置（5 小时池）",
+   "remaining_text": "剩余 100%",
+   "reset_at": "2026-12-17T22:24:51+08:00",
+   "reset_text": "2026-12-17 22:24 CST 重置（5 小时池）",
    "status": "active",
-   "used_percent": 92
+   "used_percent": 0
   },
   {
    "id": "agy-ruiwen-weekly",
    "name": "瑞雯 · 周",
-   "remaining_text": "剩余 8%",
+   "remaining_text": "剩余 6%",
    "reset_at": "2026-12-20T11:31:48+08:00",
    "reset_text": "2026-12-20 11:31 CST 重置（周池）",
    "status": "active",
-   "used_percent": 92
+   "used_percent": 94
   },
   {
    "id": "agy-ruixi",
    "name": "瑞汐",
-   "remaining_text": "剩余 40%",
-   "reset_at": "2026-12-17T16:36:03+08:00",
-   "reset_text": "2026-12-17 16:36 CST 重置（5 小时池）",
+   "remaining_text": "剩余 90%",
+   "reset_at": "2026-12-17T21:36:03+08:00",
+   "reset_text": "2026-12-17 21:36 CST 重置（5 小时池）",
    "status": "active",
-   "used_percent": 60
+   "used_percent": 10
   },
   {
    "id": "agy-ruixi-weekly",
    "name": "瑞汐 · 周",
-   "remaining_text": "剩余 27%",
+   "remaining_text": "剩余 25%",
    "reset_at": "2026-12-20T12:05:44+08:00",
    "reset_text": "2026-12-20 12:05 CST 重置（周池）",
    "status": "active",
-   "used_percent": 73
+   "used_percent": 75
   },
   {
    "id": "dedione-traffic",
@@ -111,16 +111,16 @@
   {
    "id": "landing-traffic",
    "name": "SolaDrive 落地 · 流量",
-   "remaining_text": "剩余约 1571 GB",
+   "remaining_text": "剩余约 1569 GB",
    "reset_at": null,
    "reset_text": "月流量 2TB · 2027-01-08 左右重置 · 服务器计数器口径",
    "status": "active",
-   "used_percent": 21
+   "used_percent": 22
   },
   {
    "id": "premium-traffic",
    "name": "六六云精品中转（9929）· 流量",
-   "remaining_text": "剩余约 372 GB",
+   "remaining_text": "剩余约 370 GB",
    "reset_at": null,
    "reset_text": "月流量 1TB · 2026-12-30 左右重置 · 服务器计数器口径",
    "status": "active",
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-17T16:16:38.553709+08:00",
- "updated_at_text": "2026-12-17 16:16 CST"
+ "updated_at": "2026-12-17T17:56:12.445345+08:00",
+ "updated_at_text": "2026-12-17 17:56 CST"
 }
