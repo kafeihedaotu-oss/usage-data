@@ -21,44 +21,44 @@
   {
    "id": "agy-ruiwen",
    "name": "瑞雯",
-   "remaining_text": "剩余 9%",
+   "remaining_text": "剩余 8%",
    "reset_at": "2026-12-20T11:31:48+08:00",
    "reset_text": "2026-12-20 11:31 CST 重置（5 小时池）",
    "status": "active",
-   "used_percent": 91
+   "used_percent": 92
   },
   {
    "id": "agy-ruiwen-weekly",
    "name": "瑞雯 · 周",
-   "remaining_text": "剩余 9%",
+   "remaining_text": "剩余 8%",
    "reset_at": "2026-12-20T11:31:48+08:00",
    "reset_text": "2026-12-20 11:31 CST 重置（周池）",
    "status": "active",
-   "used_percent": 91
+   "used_percent": 92
   },
   {
    "id": "agy-ruixi",
    "name": "瑞汐",
-   "remaining_text": "剩余 85%",
+   "remaining_text": "剩余 40%",
    "reset_at": "2026-12-17T16:36:03+08:00",
    "reset_text": "2026-12-17 16:36 CST 重置（5 小时池）",
    "status": "active",
-   "used_percent": 15
+   "used_percent": 60
   },
   {
    "id": "agy-ruixi-weekly",
    "name": "瑞汐 · 周",
-   "remaining_text": "剩余 39%",
+   "remaining_text": "剩余 27%",
    "reset_at": "2026-12-20T12:05:44+08:00",
    "reset_text": "2026-12-20 12:05 CST 重置（周池）",
    "status": "active",
-   "used_percent": 61
+   "used_percent": 73
   },
   {
    "id": "dedione-traffic",
    "name": "DediOne CMIN2 备份 · 流量",
-   "used_percent": 0,
-   "remaining_text": "剩余约 498 GB",
+   "used_percent": 1,
+   "remaining_text": "剩余约 497 GB",
    "reset_at": null,
    "reset_text": "月流量 500GB · 每月 17 日左右重置 · 服务器计数器口径",
    "status": "active"
@@ -111,20 +111,20 @@
   {
    "id": "landing-traffic",
    "name": "SolaDrive 落地 · 流量",
-   "remaining_text": "剩余约 130 GB",
+   "remaining_text": "剩余约 1571 GB",
    "reset_at": null,
-   "reset_text": "月流量 1TB · 2026-12-21 左右重置 · 服务器计数器口径",
+   "reset_text": "月流量 2TB · 2027-01-08 左右重置 · 服务器计数器口径",
    "status": "active",
-   "used_percent": 87
+   "used_percent": 21
   },
   {
    "id": "premium-traffic",
    "name": "六六云精品中转（9929）· 流量",
-   "remaining_text": "剩余约 375 GB",
+   "remaining_text": "剩余约 372 GB",
    "reset_at": null,
    "reset_text": "月流量 1TB · 2026-12-30 左右重置 · 服务器计数器口径",
    "status": "active",
-   "used_percent": 62
+   "used_percent": 63
   },
   {
    "id": "panda-vpn",
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-17T12:37:58.452083+08:00",
- "updated_at_text": "2026-12-17 12:37 CST"
+ "updated_at": "2026-12-17T16:16:38.553709+08:00",
+ "updated_at_text": "2026-12-17 16:16 CST"
 }
