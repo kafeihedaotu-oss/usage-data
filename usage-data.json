@@ -22,8 +22,8 @@
    "id": "agy-ruiwen",
    "name": "瑞雯",
    "remaining_text": "剩余 100%",
-   "reset_at": "2026-12-18T16:42:43+08:00",
-   "reset_text": "2026-12-18 16:42 CST 重置（5 小时池）",
+   "reset_at": "2026-12-18T22:42:22+08:00",
+   "reset_text": "2026-12-18 22:42 CST 重置（5 小时池）",
    "status": "active",
    "used_percent": 0
   },
@@ -40,8 +40,8 @@
    "id": "agy-ruixi",
    "name": "瑞汐",
    "remaining_text": "剩余 100%",
-   "reset_at": "2026-12-18T16:42:48+08:00",
-   "reset_text": "2026-12-18 16:42 CST 重置（5 小时池）",
+   "reset_at": "2026-12-18T22:42:26+08:00",
+   "reset_text": "2026-12-18 22:42 CST 重置（5 小时池）",
    "status": "active",
    "used_percent": 0
   },
@@ -58,7 +58,7 @@
    "id": "dedione-traffic",
    "name": "DediOne CMIN2 备份 · 流量",
    "used_percent": 1,
-   "remaining_text": "剩余约 494 GB",
+   "remaining_text": "剩余约 493 GB",
    "reset_at": null,
    "reset_text": "月流量 500GB · 每月 17 日左右重置 · 服务器计数器口径",
    "status": "active"
@@ -111,7 +111,7 @@
   {
    "id": "landing-traffic",
    "name": "SolaDrive 落地 · 流量",
-   "remaining_text": "剩余约 1539 GB",
+   "remaining_text": "剩余约 1533 GB",
    "reset_at": null,
    "reset_text": "月流量 2TB · 2027-01-08 左右重置 · 服务器计数器口径",
    "status": "active",
@@ -120,7 +120,7 @@
   {
    "id": "premium-traffic",
    "name": "六六云精品中转（9929）· 流量",
-   "remaining_text": "剩余约 897 GB",
+   "remaining_text": "剩余约 892 GB",
    "reset_at": null,
    "reset_text": "月流量 2TB · 2026-12-30 左右重置 · 服务器计数器口径",
    "status": "active",
@@ -145,6 +145,6 @@
    "used_percent": null
   }
  ],
- "updated_at": "2026-12-18T11:43:51.334432+08:00",
- "updated_at_text": "2026-12-18 11:43 CST"
+ "updated_at": "2026-12-18T17:42:43.103160+08:00",
+ "updated_at_text": "2026-12-18 17:42 CST"
 }
